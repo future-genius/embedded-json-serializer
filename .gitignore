@@ -1,0 +1,30 @@
+# Build artifacts
+bin/
+build/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.elf
+*.hex
+*.out
+
+# IDE specific files
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Temporary files
+*.bak
+*~
+
+# Dependencies
+*.d
